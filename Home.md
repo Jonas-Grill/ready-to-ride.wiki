@@ -6,5 +6,5 @@ Aus Gründen der Lesbarkeit wird auf der Ready to Ride Website, sowie in der Dok
 4. [Frontend](4.%20Frontend)
 5. [Linting](5.%20Linting)
 6. [Arbeitsweise](6.%20Arbeitsweise)
-7. [Logo & Präsentation](7.-Logo-&-Pr%C3%A4sentation)
+7. [Logo](https://github.com/Jonas-Grill/ready-to-ride/wiki/7.-Logo)
 8. [Ausblick](8.%20Ausblick)
